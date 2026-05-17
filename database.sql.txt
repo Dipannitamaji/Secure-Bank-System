@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS BankDB;
+USE BankDB;
+
+CREATE TABLE Accounts (
+    AccountNo INT PRIMARY KEY,
+    CustomerName VARCHAR(100) NOT NULL,
+    Balance DECIMAL(10, 2) NOT NULL DEFAULT 0.00
+);
+
+-- Dummy data to test the transfer
+INSERT INTO Accounts (AccountNo, CustomerName, Balance) VALUES (101, 'Alia', 5000.00);
+INSERT INTO Accounts (AccountNo, CustomerName, Balance) VALUES (102, 'Riya', 1500.00);
